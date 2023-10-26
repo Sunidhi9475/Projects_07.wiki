@@ -1,3 +1,2 @@
-Welcome to the Projects_07 wiki!
-Hello World!
+Hey there! I am using Github
 
