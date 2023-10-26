@@ -1,2 +1,2 @@
-Hey there! I am using Github
+Hey there! I am using Github.
 
